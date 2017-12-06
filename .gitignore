@@ -115,3 +115,5 @@ UpgradeLog*.XML
 
 # idea files
 .idea/
+config.bat
+node_modules
